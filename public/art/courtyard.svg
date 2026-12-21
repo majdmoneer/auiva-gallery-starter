@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560"><title>Courtyard library, axonometric sketch</title>
+<rect width="800" height="560" fill="#e8ceb5"/><circle cx="613" cy="116" r="70" fill="#f4ddb8"/><path d="M72 408 411 218 733 391 398 530Z" fill="#ad8974" opacity=".43"/>
+<path d="M86 364 409 177 718 354 396 503Z" fill="#ccaa90" stroke="#7c604d" stroke-width="2"/><path d="M136 318 400 167 650 308 397 452Z" fill="#93926b"/><path d="M220 333 404 228 542 337 393 429Z" fill="#c1bd8b"/><path d="M250 340 393 258 486 332 379 395Z" fill="#cfc7a1"/>
+<path d="M126 229 352 100 448 154 223 286Z" fill="#f0c9a8" stroke="#624a43" stroke-width="2"/><path d="M126 229v105l97 55V286Z" fill="#ad6953" stroke="#624a43" stroke-width="2"/><path d="M223 286 448 154v101L223 389Z" fill="#cc8a69" stroke="#624a43" stroke-width="2"/>
+<path d="M137 264 160 277v48l-23-13Zm37 20 22 13v48l-22-13Z" fill="#584b48"/>
+<path d="M251 299 277 284v48l-26 16Zm43-24 25-15v47l-25 15Zm44-25 25-15v46l-25 16Zm44-25 25-15v46l-25 16Z" fill="#6c5146"/>
+<path d="M432 132 671 270 604 311 363 175Z" fill="#efc8a7" stroke="#624a43" stroke-width="2"/><path d="M363 175 604 311v85L363 258Z" fill="#b3735c" stroke="#624a43" stroke-width="2"/><path d="M604 311 671 270v86l-67 40Z" fill="#995c48" stroke="#624a43" stroke-width="2"/>
+<path d="M390 216 417 232v43l-27-15Zm49 28 27 15v43l-27-15Zm49 27 27 16v42l-27-16Zm49 28 25 15v43l-25-15Z" fill="#624b45"/><path d="M617 332 654 310v47l-37 22Z" fill="#593f3c"/>
+<g fill="#667252"><circle cx="344" cy="364" r="18"/><circle cx="391" cy="326" r="20"/><circle cx="462" cy="373" r="21"/><circle cx="512" cy="351" r="17"/></g>
+<g stroke="#775959" stroke-width="1" opacity=".68"><path d="M62 441 255 533m323-21 165-88M78 184l166-93m345 122 114 65"/><path d="M54 436l13 10m181 84 14 7m308-21 16-9m149-79 15-9M72 189l13-8m150-84 17-10"/></g></svg>
